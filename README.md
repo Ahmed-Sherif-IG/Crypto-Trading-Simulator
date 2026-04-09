@@ -68,6 +68,13 @@ Acts as the controller:
 
 ---
 
+## Data
+
+The system uses historical cryptocurrency market data stored in CSV format.
+A sample dataset is included in the `data/` folder.
+
+---
+
 ## How It Works
 
 1. The program loads market data from a CSV file  
