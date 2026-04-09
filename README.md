@@ -1,5 +1,5 @@
 # Cryptocurrency Trading Simulator (C++)
-
+A C++-based cryptocurrency market simulation engine that models an order book system with bid/ask matching, wallet management, and time-based market replay using real historical data.
 ## Overview
 This project is a command-line cryptocurrency trading simulator developed in C++. It processes historical market data from a CSV file and allows users to simulate trading by placing bids and asks in a live order book environment.
 
